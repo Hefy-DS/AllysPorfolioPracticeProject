@@ -1,41 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8"/> <!-- Sætter tegnsættet til UTF-8, så specialtegn vises korrekt -->
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/><!-- Gør siden responsiv ved at tilpasse layoutet til skærmbredden på enheder -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-        <title>Ally's Portfolio</title> <!-- Teksten der vises i browsertitlen eller fanebladet -->
-        <meta name="description" content="The portfolio page for Ally Reynolds, including smaples and contact information."/> <!-- Kort beskrivelse af siden til søgemaskiner (SEO) -->
+    <title>Ally's Portfolio</title>
+    <meta
+      name="description"
+      content="The portfolio page for Ally Reynolds, including samples and contact information."
+    />
+    <meta property="og:title" content="Ally Reynolds's Porfolio" />
+    <meta
+      property="og:description"
+      content="The portfolio page for Ally Reynolds, including samples and contact information."
+    />
 
-        <meta property="og:title" content="Ally Reynolds' Portfolio"/> <!-- Titel der bruges, når siden deles på sociale medier (Open Graph) -->
-        <meta property="og:description" content="The portfolio page for Ally Reynolds, including smaples and contact information."/> <!-- Beskrivelse der bruges ved deling på sociale medier -->
+    <meta property="og:url" content="https://allyreynolds.azurewebsites.net" />
+    <link rel="canonical" href="https://allyreynolds.azurewebsites.net" />
 
-        <meta property="og:url" content="indsæt deployed url hér"/> <!-- URL til den offentliggjorte version af siden -->
-        <link rel="canonical" href="samme url som ovenstående hér"/> <!-- Angiver den kanoniske (officielle) URL for at undgå duplicate content problemer -->
+    <meta
+      property="og:image"
+      content="https://allyreynolds.azurewebsites.net/img/ally.png"
+    />
+    <meta property="og:image:alt" content="A smiling Ally Reynolds." />
 
-        <meta property="og:image" content="weburl.img/ally"/> <!-- URL til et billede, der vises ved deling på sociale medier -->
-        <meta property="og:image:alt" content="A smiling Ally Reynolds."/> <!-- Alternativ tekst til billedet for tilgængelighed og SEO -->
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="twitter:card" content="summary_large_image" />
 
-        <meta property="og:locale" content="en_US"/> <!-- Angiver sprog og landekode til Open Graph metadata -->
-        <meta property="og:type" content="website"/> <!-- Angiver typen af indhold til sociale medier (her: en hjemmeside) -->
-        <meta property="twitter:card" content="summary_large_image"/> <!-- Indstilling til Twitter-visning (her: et kort med stort billede) -->
-
-        <link rel="shortcut icon" href="favicon.ico"/> <!-- Angiver sidens favicon (det lille ikon der vises i browserens faneblad) -->
-        <link rel="stylesheet" href="css/site.css"><!-- Linker til et eksternt CSS-stylesheet, som styrer sidens udseende og layout -->
-
-    </head>
-    <body>
-        <header>
-
-        </header>
-        <main>
-
-        </main>
-        <footer>
-
-        </footer>
-        <script src="js/app.js"></script> <!-- Indlæser en ekstern JavaScript-fil (app.js) fra mappen 'js' for at tilføje interaktivitet -->
-        <script></script> <!-- Tomt script-tag: kan bruges til at skrive JavaScript direkte i HTML-filen -->
-                            <!-- (Hvis det ikke skal bruges, kan det fjernes for at holde koden ren) -->
-    </body>
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <main>
+      <div class="hero">
+        <h1>Hi, I'm<br />Ally</h1>
+        <img src="img/Ally2.png" alt="A picture of me smiling." />
+      </div>
+      <div id="contact-me">
+        <h2>This is how to contact me</h2>
+        <form id="contact-form" action="" method="post">
+          <label for="name">Name: </label>
+          <input id="name" type="text" name="name" required />
+          <label for="email">Email: </label>
+          <input id="email" type="email" name="email" required />
+          <label for="message">Message: </label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <div>
+            <button type="submit">Contact Ally</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+      <div id="portfolio-section">
+        <div>
+          <h2>This is some of my work</h2>
+          <a href="portfolio.html">see more</a>
+        </div>
+        <img src="img/LandingPageCollage.png" alt="My portfolio collage, including images of my adoption campaign, restaurant site, and kids sports site." />
+      </div>
+      <div id="my-story">
+        <h2>This is my story</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eum minima commodi explicabo. Voluptatibus quaerat doloribus, ut eius pariatur, fugiat quis soluta in quasi officia excepturi.
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur ipsum nulla dolorum accusantium expedita ex voluptatum non quam facere eveniet.
+        </p>
+      </div>
+    </main>
+    <footer>
+      &copy; <span id="copyrightYear">2021</span> by Ally Reynolds.
+    </footer>
+    <script src="js/app.js"></script>
+    <script>
+      app.homepage();
+    </script>
+  </body>
 </html>
